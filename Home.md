@@ -1,6 +1,6 @@
 # Welcome to the project-group05 wiki!
 
-[Phase 1 Presentation](https://github.com/TCNJ-degoodj/project-group05/blob/main/Group05%20Docs/CSC%20315%20Group%20Project.pdf)
+[Phase 1 Presentation:](https://github.com/TCNJ-degoodj/project-group05/blob/main/Group05%20Docs/CSC%20315%20Group%20Project.pdf)
 This is our beginning presentation to present what we were doing for the project, how it's sustainable, what our second proposed project was, and the information that we needed. <br>
 Presentation video link: https://youtu.be/uXRmlDc3e4E
 
@@ -15,7 +15,7 @@ This phase we clarified our Schema Diagram, discussed Normal Forms related to th
 [Sample Phase 4 Query](https://github.com/TCNJ-degoodj/project-group05/blob/main/Group05%20Docs/Phase%20IV%20q3.sql) <br>
 Presentation video link: https://youtu.be/NFG8FQUW-WI
 
-[Phase 5 ](https://github.com/TCNJ-degoodj/project-group05/blob/main/Group05%20Docs/Group05%20Final%20Report.pdf)
+[Phase 5:](https://github.com/TCNJ-degoodj/project-group05/blob/main/Group05%20Docs/Group05%20Final%20Report.pdf)
 This is our final write up where we discussed how our project went and how we completed it. We reiterated how our project is important for sustainability and how a supplier or customer of Silvies Valley Ranch can use the information we provided.
 
 
