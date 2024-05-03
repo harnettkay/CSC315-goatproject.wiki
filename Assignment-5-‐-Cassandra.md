@@ -1,0 +1,1 @@
+[Group05 Cassandra Presentation](https://github.com/TCNJ-degoodj/project-group05/blob/3be3785f2626d16b7802407ccb870f5b5ab8b790/Group05%20Docs/Assignment%205%20-%20Cassandra.pdf)
