@@ -19,9 +19,9 @@ Presentation video link: https://youtu.be/NFG8FQUW-WI
 This is our final write up where we discussed how our project went and how we completed it. We reiterated how our project is important for sustainability and how a supplier or customer of Silvies Valley Ranch can use the information we provided.
 
 
-Group05’s Public Repos:
-Nick Valentino https://github.com/Nickval27 
-Patrick Schaeffer https://github.com/patschaef 
+Group05’s Public Repos: <br>
+Nick Valentino https://github.com/Nickval27 <br>
+Patrick Schaeffer https://github.com/patschaef <br>
 Kayley Harnett https://github.com/harnettkay 
 
 
