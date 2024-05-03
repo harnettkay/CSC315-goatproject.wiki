@@ -22,6 +22,6 @@ This is our final write up where we discussed how our project went and how we co
 Group05’s Public Repos: <br>
 Nick Valentino https://github.com/Nickval27 <br>
 Patrick Schaeffer https://github.com/patschaef <br>
-Kayley Harnett https://github.com/harnettkay 
+Kayley Harnett https://github.com/harnettkay/CSC315-goatproject
 
 
