@@ -1,1 +1,3 @@
 [Group05 Cassandra Presentation](https://github.com/TCNJ-degoodj/project-group05/blob/3be3785f2626d16b7802407ccb870f5b5ab8b790/Group05%20Docs/Assignment%205%20-%20Cassandra.pdf)
+
+This is our group's presentation on the Cassandra database, a wide-column database that uses linked nodes to help better protect users' data. We discuss its performance and various features of the database, as well as its general structure and differences from other popular databases.
