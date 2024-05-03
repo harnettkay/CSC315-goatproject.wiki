@@ -1,4 +1,4 @@
-Welcome to the project-group05 wiki!
+# Welcome to the project-group05 wiki!
 
 [Phase 1 Presentation](https://github.com/TCNJ-degoodj/project-group05/blob/main/Group05%20Docs/CSC%20315%20Group%20Project.pdf)
 This is our beginning presentation to present what we were doing for the project, how it's sustainable, what our second proposed project was, and the information that we needed.
